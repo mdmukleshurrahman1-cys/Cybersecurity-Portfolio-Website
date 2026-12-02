@@ -1,131 +1,123 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Cybersecurity portfolio of Md Mukleshur Rahman, focused on SOC operations, blue team security, and threat detection.">
-  <title>Md Mukleshur Rahman | Aspiring SOC Analyst & Penetration Tester | Portfolio</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cybersecurity portfolio of Md Mukleshur Rahman — SOC Analyst, Penetration Tester and Blue Team enthusiast.">
+  <title>Md Mukleshur Rahman | Cybersecurity Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div class="grid-bg"></div>
   <header class="topbar">
-    <a class="brand" href="#home"><span class="brand-mark">MR</span><span>Md Mukleshur Rahman</span></a>
+    <a class="brand" href="#home"><span class="brand-mark">MR</span><span>MR<span class="accent">.SEC</span></span></a>
     <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-    <nav id="nav">
-      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a>
-      <a href="#training">Training</a><a href="#contact" class="nav-cta">Contact</a>
+    <nav id="nav" aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#about">About Me</a>
+      <a href="#blue-team">Blue Team (SOC)</a>
+      <a href="#red-team">Red Team (Pentesting)</a>
+      <a href="#projects">Projects &amp; Labs</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#skills">Skills &amp; Tools</a>
+      <a class="nav-contact" href="#contact">Contact</a>
     </nav>
   </header>
 
   <main>
     <section class="hero section" id="home">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="pulse"></span> CYBERSECURITY • BLUE TEAM</p>
-        <h1>Building skills to <span>detect, investigate</span> and respond to threats.</h1>
-        <p class="lead">I’m Md Mukleshur Rahman, an aspiring SOC Analyst focused on security monitoring, log analysis, threat detection and incident response.</p>
-        <div class="actions">
-          <a class="button primary" href="#projects">Explore my work <span>↗</span></a>
-          <a class="button secondary" href="#contact">Get in touch</a>
-        </div>
-        <p class="availability"><span class="dot"></span> Open to learning, collaboration and entry-level opportunities</p>
+        <div class="status"><span class="pulse"></span> OPEN TO CYBERSECURITY OPPORTUNITIES</div>
+        <p class="eyebrow">HELLO, I'M</p>
+        <h1>Md Mukleshur<br><span class="gradient-text">Rahman</span></h1>
+        <h2>Cybersecurity Specialist <span class="accent">|</span> SOC Analyst <span class="accent">|</span> Penetration Tester <span class="accent">|</span> Blue Team</h2>
+        <p class="intro">I’m building practical skills in security operations, threat detection, vulnerability assessment and incident response. I enjoy investigating security events, understanding how attacks work, and helping make systems more secure.</p>
+        <div class="hero-actions"><a class="btn primary" href="#projects">Explore My Work <span>↗</span></a><a class="btn secondary" href="#contact">Contact Me</a></div>
+        <div class="quick-stats"><div><strong>Blue Team</strong><span>Focus area</span></div><div><strong>TryHackMe</strong><span>Hands-on labs</span></div><div><strong>Continuous</strong><span>Learning mindset</span></div></div>
       </div>
-      <div class="terminal" aria-label="Security terminal illustration">
-        <div class="terminal-head"><div><i></i><i></i><i></i></div><span>security-console</span><span>•••</span></div>
-        <div class="terminal-body">
-          <p><b>analyst@portfolio</b>:<em>~</em>$ whoami</p>
-          <p class="out">Aspiring SOC Analyst</p>
-          <p><b>analyst@portfolio</b>:<em>~</em>$ focus --areas</p>
-          <p class="out">[ SIEM, Log Analysis, Threat Detection ]</p>
-          <p><b>analyst@portfolio</b>:<em>~</em>$ status</p>
-          <p class="success">● Learning • Practicing • Improving</p>
-          <p><b>analyst@portfolio</b>:<em>~</em>$ <span class="cursor">▍</span></p>
+      <div class="terminal-wrap">
+        <div class="terminal">
+          <div class="terminal-head"><div class="dots"><i></i><i></i><i></i></div><span>rahman@security-lab:~</span><span class="terminal-lock">● SECURE</span></div>
+          <div class="terminal-body">
+            <p><span class="green">┌──(rahman㉿kali)-[~]</span></p>
+            <p><span class="blue">└─$</span> whoami</p><p class="output">Md Mukleshur Rahman</p>
+            <p><span class="blue">└─$</span> cat focus.txt</p><p class="output">SOC Analysis<br>Threat Detection<br>Incident Response<br>Penetration Testing</p>
+            <p><span class="blue">└─$</span> ./mission.sh</p><p class="green">[+] Learn. Detect. Investigate. Secure.</p>
+            <p><span class="blue">└─$</span> <span class="cursor"></span></p>
+          </div>
         </div>
-        <div class="terminal-foot"><span>AUTHORIZED LABS ONLY</span><span>SECURITY-FIRST MINDSET</span></div>
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="shield">⬡<span>SECURITY<br>MINDED</span></div>
       </div>
-      <div class="scroll-note">SCROLL TO EXPLORE <span>↓</span></div>
     </section>
 
     <section class="section" id="about">
-      <div class="section-label">01 / ABOUT</div>
-      <div class="section-grid">
-        <h2>Curious by nature.<br><span>Security-minded by choice.</span></h2>
-        <div class="section-text">
-          <p>I’m developing a career in Security Operations, with an interest in how defenders monitor systems, investigate suspicious activity and respond to security incidents.</p>
-          <p>Through hands-on cybersecurity labs and continuous study, I’m building a practical foundation in networking, Linux, security fundamentals and blue-team workflows. I aim to document what I learn clearly and responsibly.</p>
-          <p class="note">This portfolio presents training and lab work—not commercial SOC employment. Project details will be added as I complete and document them.</p>
-        </div>
+      <div class="section-label">01 / ABOUT ME</div><h2 class="section-title">Curious mind. <span class="gradient-text">Security first.</span></h2>
+      <div class="about-grid">
+        <p class="large-copy">I’m an aspiring cybersecurity professional focused on developing real-world defensive and offensive security skills through structured learning and hands-on practice.</p>
+        <div class="about-card"><p>My current learning journey includes Linux, networking, web security, security monitoring and investigation workflows. I practice in authorized labs and controlled environments, and I’m working toward a career in a SOC or cybersecurity team.</p><p class="mono-note">// Always learning. Always improving.</p></div>
       </div>
+    </section>
+
+    <section class="section" id="blue-team">
+      <div class="section-label">02 / DEFENSIVE SECURITY</div><h2 class="section-title">Blue Team <span class="gradient-text">— SOC</span></h2>
+      <div class="skill-grid">
+        <article class="skill-card"><div class="skill-icon">⌁</div><h3>Security Monitoring</h3><p>Learning to monitor security events, review alerts and understand SIEM workflows.</p></article>
+        <article class="skill-card"><div class="skill-icon">▤</div><h3>Log Analysis</h3><p>Practicing analysis of system and network logs to identify unusual activity.</p></article>
+        <article class="skill-card"><div class="skill-icon">⛨</div><h3>Incident Response</h3><p>Building skills in triage, investigation, evidence handling and incident documentation.</p></article>
+        <article class="skill-card"><div class="skill-icon">◈</div><h3>Threat Detection</h3><p>Developing detection knowledge through hands-on labs and security scenarios.</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="red-team">
+      <div class="section-label">03 / OFFENSIVE SECURITY</div><h2 class="section-title">Red Team <span class="gradient-text">— Pentesting</span></h2>
+      <div class="skill-grid">
+        <article class="skill-card"><div class="skill-icon">⌕</div><h3>Reconnaissance</h3><p>Practicing authorized information gathering and attack-surface discovery.</p></article>
+        <article class="skill-card"><div class="skill-icon">⌘</div><h3>Web Application Testing</h3><p>Learning request analysis, web vulnerabilities and responsible validation in labs.</p></article>
+        <article class="skill-card"><div class="skill-icon">◇</div><h3>Vulnerability Assessment</h3><p>Building practical experience identifying and documenting security weaknesses.</p></article>
+        <article class="skill-card"><div class="skill-icon">$</div><h3>Tools &amp; Labs</h3><p>Kali Linux, Nmap, Burp Suite and Metasploit in authorized practice environments.</p></article>
+      </div>
+      <p class="disclaimer">These sections describe current learning and lab practice, not claimed professional experience.</p>
     </section>
 
     <section class="section" id="skills">
-      <div class="section-label">02 / SKILLS & TOOLS</div>
-      <div class="section-heading"><h2>My learning toolkit</h2><p>Areas I’m studying and practicing. Update this list as your skills grow.</p></div>
+      <div class="section-label">04 / TECHNICAL TOOLKIT</div><h2 class="section-title">Skills & <span class="gradient-text">technologies</span></h2>
       <div class="skill-grid">
-        <article class="skill-card"><span class="icon">⌁</span><h3>Security Operations</h3><p>SOC concepts · Alert triage · Incident response fundamentals</p></article>
-        <article class="skill-card"><span class="icon">▤</span><h3>Log Analysis</h3><p>Event review · Windows/Linux logs · Investigation notes</p></article>
-        <article class="skill-card"><span class="icon">◉</span><h3>Threat Detection</h3><p>Detection concepts · Indicators · MITRE ATT&CK framework</p></article>
-        <article class="skill-card"><span class="icon">⌘</span><h3>Systems & Networking</h3><p>Linux · Kali Linux · TCP/IP · DNS · Network fundamentals</p></article>
-        <article class="skill-card"><span class="icon">▣</span><h3>Security Tools</h3><p>TryHackMe labs · Burp Suite · Wireshark (add only tools you have practiced)</p></article>
-        <article class="skill-card"><span class="icon">✳</span><h3>Core Practices</h3><p>Reconnaissance · Documentation · Authorized security testing</p></article>
+        <article class="skill-card"><div class="skill-icon">⌘</div><h3>Systems & Networking</h3><p>Linux · Kali Linux · TCP/IP · DNS · HTTP/S · Network fundamentals</p></article>
+        <article class="skill-card"><div class="skill-icon">◈</div><h3>Security Operations</h3><p>SIEM fundamentals · Log analysis · Threat detection · Alert triage</p></article>
+        <article class="skill-card"><div class="skill-icon">⌕</div><h3>Security Testing</h3><p>Nmap · Burp Suite · Reconnaissance · Vulnerability assessment</p></article>
+        <article class="skill-card"><div class="skill-icon">⛨</div><h3>Incident Response</h3><p>Evidence collection · Investigation workflow · Incident documentation</p></article>
       </div>
+      <p class="disclaimer">Tools and skills listed represent learning and practical exposure; proficiency grows through ongoing practice.</p>
     </section>
 
     <section class="section" id="projects">
-      <div class="section-label">03 / PROJECTS</div>
-      <div class="section-heading"><h2>Hands-on work</h2><p>Replace these starter cards with your own completed lab reports. Never publish flags, credentials or sensitive target details.</p></div>
+      <div class="section-label">05 / PRACTICAL WORK</div><h2 class="section-title">Selected <span class="gradient-text">projects</span></h2>
       <div class="project-grid">
-        <article class="project-card">
-          <div class="project-top"><span class="project-type">SOC LAB</span><span>01</span></div>
-          <h3>Security Log Investigation</h3>
-          <p>Document a practice investigation: alert context, relevant events, timeline, analysis and conclusion.</p>
-          <div class="tags"><span>Log Analysis</span><span>Investigation</span></div>
-          <a href="#contact" class="text-link">Project write-up coming soon ↗</a>
-        </article>
-        <article class="project-card">
-          <div class="project-top"><span class="project-type">BLUE TEAM</span><span>02</span></div>
-          <h3>Suspicious Activity Triage</h3>
-          <p>Show how you would validate an alert, identify evidence, assess impact and recommend next steps in a lab.</p>
-          <div class="tags"><span>Alert Triage</span><span>MITRE ATT&CK</span></div>
-          <a href="#contact" class="text-link">Project write-up coming soon ↗</a>
-        </article>
-        <article class="project-card">
-          <div class="project-top"><span class="project-type">NETWORK</span><span>03</span></div>
-          <h3>Network Traffic Analysis</h3>
-          <p>Use a permitted sample capture to describe traffic patterns, observations and defensive takeaways.</p>
-          <div class="tags"><span>Networking</span><span>Wireshark</span></div>
-          <a href="#contact" class="text-link">Project write-up coming soon ↗</a>
-        </article>
+        <article class="project-card"><div class="project-top"><span>01 / SOC</span><span class="project-symbol">⌁</span></div><h3>SOC Investigation Labs</h3><p>Hands-on investigation exercises focused on reviewing security events, identifying suspicious activity and documenting findings.</p><div class="tags"><span>SIEM</span><span>Alert Triage</span><span>Blue Team</span></div><a href="https://github.com/" target="_blank" rel="noreferrer">Add project repository ↗</a></article>
+        <article class="project-card"><div class="project-top"><span>02 / LOGS</span><span class="project-symbol">▤</span></div><h3>Security Log Analysis</h3><p>Practice analyzing system and network logs to establish context, spot anomalies and summarize potential security incidents.</p><div class="tags"><span>Log Analysis</span><span>Linux</span><span>Detection</span></div><a href="https://github.com/" target="_blank" rel="noreferrer">Add project repository ↗</a></article>
+        <article class="project-card"><div class="project-top"><span>03 / WEB</span><span class="project-symbol">⌘</span></div><h3>Web Security Testing</h3><p>Authorized lab exercises exploring web application attack surfaces, request analysis and responsible vulnerability validation.</p><div class="tags"><span>Burp Suite</span><span>OWASP</span><span>Web Security</span></div><a href="https://github.com/" target="_blank" rel="noreferrer">Add project repository ↗</a></article>
       </div>
+      <p class="disclaimer">Replace the sample project descriptions and links with your own lab reports, screenshots and GitHub repositories before publishing.</p>
     </section>
 
-    <section class="section" id="training">
-      <div class="section-label">04 / TRAINING</div>
-      <div class="section-grid">
-        <h2>Learning through<br><span>practice.</span></h2>
-        <div class="section-text">
-          <div class="timeline-item"><span class="timeline-dot"></span><div><h3>TryHackMe</h3><p>Hands-on cybersecurity training. Add your completed learning paths, certificates and relevant SOC/blue-team rooms here.</p><small>Training • Ongoing / update with completion date</small></div></div>
-          <div class="timeline-item"><span class="timeline-dot"></span><div><h3>Independent Labs</h3><p>Document authorized practice labs, tools used, what you observed and what you learned.</p><small>Self-directed learning</small></div></div>
-          <p class="note">Only list paths, certificates and dates you have actually completed. Link to public certificates where available.</p>
-        </div>
-      </div>
+    <section class="section" id="certifications">
+      <div class="section-label">06 / LEARNING JOURNEY</div><h2 class="section-title">Training & <span class="gradient-text">development</span></h2>
+      <div class="learning-card"><div class="learning-badge">THM</div><div><h3>TryHackMe — Hands-on cybersecurity labs</h3><p>Practical learning across cybersecurity fundamentals, Linux, networking, web security and security-focused exercises.</p><span class="learning-note">Add your verified certificates, badges and profile link here.</span></div></div>
+      <div class="learning-card"><div class="learning-badge green-badge">+</div><div><h3>Continuous professional development</h3><p>Expanding knowledge through practical labs, technical reading, write-ups and independent security projects.</p></div></div>
     </section>
 
-    <section class="contact section" id="contact">
-      <div class="section-label">05 / CONTACT</div>
-      <div class="contact-box">
-        <p class="eyebrow">LET’S CONNECT</p>
-        <h2>Interested in security<br><span>and continuous learning?</span></h2>
-        <p>Connect with me about cybersecurity, SOC learning and blue-team projects.</p>
-        <div class="actions">
-          <a class="button primary" href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
-          <a class="button secondary" href="https://github.com/" target="_blank" rel="noreferrer">GitHub ↗</a>
-          <a class="button secondary" href="mailto:your.email@example.com">Email ↗</a>
-        </div>
-        <p class="note">Before publishing: replace the LinkedIn, GitHub and email links with your real profile links.</p>
-      </div>
+    <section class="contact-section section" id="contact">
+      <div class="section-label">07 / GET IN TOUCH</div><h2 class="section-title">Let’s connect and <span class="gradient-text">secure what matters.</span></h2>
+      <p>Interested in cybersecurity opportunities, collaboration or sharing knowledge? Feel free to connect.</p>
+      <div class="contact-links"><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://github.com/" target="_blank" rel="noreferrer">GitHub ↗</a><a href="mailto:YOUR_EMAIL@example.com">Email ↗</a></div>
+      <p class="edit-note">Update the LinkedIn, GitHub and email links in <code>index.html</code> before going live.</p>
     </section>
   </main>
-  <footer><span>© <span id="year"></span> Md Mukleshur Rahman</span><span>Built for learning • Authorized labs only</span></footer>
+  <footer><span>© <span id="year"></span> Md Mukleshur Rahman</span><span>Designed with a security-first mindset <b>◆</b></span></footer>
   <script src="script.js"></script>
 </body>
 </html>
